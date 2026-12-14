@@ -1,0 +1,11 @@
+
+fastapi
+uvicorn
+streamlit
+sqlalchemy
+pandas
+plotly
+requests
+pytest
+httpx
+httpx2
