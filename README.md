@@ -276,6 +276,13 @@ The narrated screen-share demonstration covers the requirements provided in the 
 - Walk through the main API, database, and frontend implementation.
 - Demonstrate automated tests and their results.
 
+## 🎥 Demo Video
+
+### Screen-share Demonstration (10 Minutes)
+
+[Watch HealthTrack Screen-share Demo](https://drive.google.com/file/d/1_HwPUqM_qUCdRFMXjIcLEbbDIIKfWQk1/view?usp=sharing)
+
+
 ## 📌 Project Information
 
 **Project:** HealthTrack – Patient Symptom Tracking Application
