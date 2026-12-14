@@ -209,6 +209,8 @@ python -m pytest tests/test_symptoms.py -v
 
 **Latest verified test result: 13 passed.**
 
+Tests use an isolated in-memory SQLite database to avoid modifying the application's actual symptom records during testing.
+
 ## 🏗️ Key Design Decisions
 
 1. **SQLite:** A lightweight database that does not require a separate database server.
@@ -218,6 +220,7 @@ python -m pytest tests/test_symptoms.py -v
 5. **Streamlit:** Interactive frontend with separate dashboard, history, and analytics pages.
 6. **Pandas and Plotly:** Data processing and symptom severity visualization.
 7. **Separation of concerns:** Frontend, API routes, database configuration, and data models are maintained in separate modules.
+8. **Frontend-backend communication:** Streamlit sends HTTP requests to FastAPI endpoints using the Requests library. The API processes requests and interacts with the SQLite database.
 
 ## 🤖 AI Usage Disclosure
 
@@ -247,6 +250,31 @@ AI assistance was used as a development aid. The application was run and tested 
 - Exportable patient reports.
 - Healthcare provider dashboard.
 - Additional automated test coverage.
+
+## 🎥 Application Demo
+
+The narrated screen-share demonstration covers the requirements provided in the assessment.
+
+  ### Must Have Requirements
+- Demonstrate the symptom data model containing patient ID, symptom description, severity (1–10), and timestamp.
+- Show that at least five symptom records can be stored and retrieved for one patient with unique timestamps.
+- Demonstrate the POST API endpoint for submitting symptom records.
+- Show input validation for empty symptom descriptions and invalid severity values.
+- Demonstrate successful API responses and appropriate error responses.
+- Demonstrate the GET API endpoint retrieving patient-specific symptom records in ascending timestamp order.
+
+   ### Should Have Requirements
+- Demonstrate the frontend symptom submission form.
+- Display symptom records in a table, with the latest entries at the bottom.
+- Demonstrate user feedback for network and server errors.
+
+    ### Could Have Requirements
+- Demonstrate the line chart displaying average symptom severity over the last 30 days.
+
+    ### Additional Technical Walkthrough
+- Explain the application architecture: Streamlit, FastAPI, SQLAlchemy, and SQLite.
+- Walk through the main API, database, and frontend implementation.
+- Demonstrate automated tests and their results.
 
 ## 📌 Project Information
 
